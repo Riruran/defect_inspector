@@ -1,0 +1,20 @@
+﻿# build outputs
+**/build/
+**/Debug/
+**/Release/
+**/.vs/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/*.vcxproj*
+**/*.sln
+
+# onnxruntime SDK (do not commit)
+onnx_infer_cpp/onnxruntime-win-x64-1.21.0/
+
+# python
+__pycache__/
+*.pyc
+venv/
+
+# optional: keep repo small (recommend)
+model/model.pth
